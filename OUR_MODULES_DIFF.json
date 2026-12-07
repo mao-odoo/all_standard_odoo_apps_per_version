@@ -3257,6 +3257,7 @@
             "l10n_ro_reports_sale_purchase",
             "l10n_ro_saft_stock",
             "l10n_se_bban",
+            "l10n_sk_peppol",
             "l10n_tr_nilvera_edispatch",
             "l10n_tr_nilvera_einvoice_extended",
             "l10n_tw_edi_ecpay",
@@ -3468,6 +3469,7 @@
             "l10n_ro_reports_sale_purchase",
             "l10n_ro_saft_stock",
             "l10n_se_bban",
+            "l10n_sk_peppol",
             "l10n_tr_nilvera_einvoice_extended",
             "l10n_tw_edi_ecpay",
             "l10n_tw_edi_ecpay_website_sale",
@@ -3878,6 +3880,7 @@
             "l10n_se_returns",
             "l10n_si_intrastat",
             "l10n_si_reports_ddv",
+            "l10n_sk_peppol",
             "l10n_sk_reports",
             "l10n_tr_gib_invoice_scenarios",
             "l10n_tr_nilvera_base_vat",
@@ -4050,6 +4053,7 @@
             "l10n_ro_reports_sale_purchase",
             "l10n_se_returns",
             "l10n_si_reports_ddv",
+            "l10n_sk_peppol",
             "l10n_tr_nilvera_einvoice_extended",
             "pos_iot_ingenico",
             "pos_restaurant_adyen",
@@ -4104,6 +4108,7 @@
             "l10n_pl_edi_batch",
             "l10n_pl_edi_offline",
             "l10n_ro_reports_sale_purchase",
+            "l10n_sk_peppol",
             "l10n_tr_nilvera_einvoice_subscription_sale",
             "l10n_tw_edi_ecpay_sale",
             "mrp_iot",
@@ -4518,6 +4523,7 @@
             "hr_payroll_account_expense",
             "hr_payroll_accountant_expense",
             "hr_payroll_address_extended",
+            "hr_payroll_late_attendance",
             "hr_slides",
             "hr_survey",
             "l10n_ar_edi_partner_autocomplete",
@@ -4525,7 +4531,6 @@
             "l10n_do_edi_pos",
             "l10n_ec_website_sale",
             "l10n_eg_hr_payroll_attendance",
-            "l10n_hr_payroll_late_attendance",
             "l10n_in_hr_payroll_sign",
             "l10n_jp_purchase",
             "l10n_jp_sale",
@@ -4588,7 +4593,8 @@
             "sale_mrp_margin",
             "sale_project_margin",
             "sale_stock_margin",
-            "sale_timesheet_margin"
+            "sale_timesheet_margin",
+            "test_hair_salon"
         ]
     }
 }
